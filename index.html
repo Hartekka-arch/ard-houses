@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="lv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARD Houses | Māju būvniecība un moduļu mājas Latgalē</title>
+<meta name="description" content="ARD Houses piedāvā privātmāju būvniecību un moduļu mājas Latvijā, galvenokārt Latgalē. Pārrunājiet savu ieceri pa tālruni +371 26641184.">
+<meta property="og:title" content="ARD Houses | Māju būvniecība un moduļu mājas">
+<meta property="og:locale" content="lv_LV">
+<meta name="theme-color" content="#192d24">
+<link rel="icon" href="ard.svg" type="image/svg+xml">
+<link rel="preload" href="Manrope_700Bold.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+<symbol id="logo" viewBox="0 0 52 46"><path d="M2 42V20L21 3L40 20V42M12 42V24L31 7L50 24V42M22 42V28L31 20" fill="none" stroke="currentColor" stroke-width="3.6"/></symbol>
+<symbol id="phone" viewBox="0 0 24 24"><path d="M7.8 3.2a1.6 1.6 0 0 0-1.9-.9l-2.2.6C2.5 3.2 2 4.1 2.2 5.5c1 8.3 8 15.3 16.3 16.3 1.4.2 2.3-.3 2.6-1.5l.6-2.2a1.6 1.6 0 0 0-.9-1.9l-4.1-1.7c-.6-.3-1.2-.1-1.7.4l-1.6 1.9a16 16 0 0 1-6.2-6.2L9.1 9c.5-.5.7-1.1.4-1.7z"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+<symbol id="chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+<symbol id="msg" viewBox="0 0 24 24"><path d="M5 3.5h14A2.5 2.5 0 0 1 21.5 6v10A2.5 2.5 0 0 1 19 18.5H9L3 22V6A2.5 2.5 0 0 1 5 3.5Z"/><path d="M7 9h10M7 13h7"/></symbol>
+</svg>
+<main>
+<section class="hero" id="sakums" aria-label="ARD Houses">
+<div class="photos" aria-hidden="true"><img src="saulriets.webp" fetchpriority="high" alt="" class="show"><img src="koka-maja.webp" alt=""><img src="maju-komplekss.webp" alt=""></div>
+<header class="wrap">
+<a href="#sakums" class="brand" aria-label="ARD Houses sākumlapa"><svg aria-hidden="true"><use href="#logo"/></svg>ARD Houses</a>
+<nav id="menu" aria-label="Galvenā izvēlne">
+<a href="#sakums">Sākums</a>
+<a href="#piedavajums">Piedāvājums</a>
+<a href="#projekti" class="projectLink" hidden>Projekti</a>
+<a href="#jautajumi">Jautājumi</a>
+<a href="#kontakti">Kontakti</a>
+</nav>
+<a href="tel:+37126641184" class="call pill"><svg aria-hidden="true"><use href="#phone"/></svg>+371 26641184</a>
+<button id="toggle" aria-expanded="false" aria-label="Izvēlne" aria-controls="menu"><span></span><span></span></button>
+</header>
+<div class="intro wrap">
+<div class="location"><svg aria-hidden="true"><use href="#pin"/></svg>Latgale, Latvija</div>
+<h1>Māju būvniecība<br>un moduļu mājas</h1>
+<div class="actions"><a href="#piedavajums" class="pill primary">Mūsu piedāvājums</a><a href="#projekti" class="pill secondary">Skatīt projektus</a></div>
+</div>
+<div class="controls wrap">
+<div class="progress" aria-hidden="true"><span id="current">01</span><div class="track"><div></div></div><span id="total">03</span></div>
+<div class="slider"><span id="caption" aria-live="polite">A veida mājas</span>
+<button class="round prev" aria-label="Iepriekšējais attēls"><svg aria-hidden="true"><use href="#chevron"/></svg></button>
+<button class="round next" aria-label="Nākamais attēls"><svg aria-hidden="true"><use href="#chevron"/></svg></button>
+</div></div>
+</section>
+<section class="wrap block" id="piedavajums">
+<h2>Mūsu piedāvājums</h2>
+<div class="offers">
+<article>
+<figure><img src="privatmaja.jpg" loading="lazy" alt="Divstāvu māja ar tumšu koka apdari"></figure>
+<h3>Privātmāju būvniecība</h3>
+<p>Plānojat būvēt ģimenes māju? Pārrunāsim jūsu zemesgabala īpatnības, vēlamo plānojumu un būvdarbu apjomu.</p>
+<details><summary>Ko sagatavot sarunai?</summary><p>Noderēs zemesgabala atrašanās vieta, aptuvenā mājas platība un vēlamais istabu skaits. Ja jums jau ir skice vai projekts, pastāstiet par to.</p></details>
+</article>
+<article>
+<figure><img src="maju-komplekss.webp" loading="lazy" alt="Koka mājiņas ar terasēm"></figure>
+<h3>Moduļu mājas</h3>
+<p>Moduļu māju veido no iepriekš izgatavotām daļām, ko savieno būvlaukumā. Apspriedīsim, kāds izmērs un telpu sadalījums jums derētu.</p>
+<details><summary>Ko sagatavot sarunai?</summary><p>Pastāstiet, cik cilvēku mājā dzīvos un vai plānojat to izmantot visu gadu. Moduļu piegādei svarīgi zināt arī to, kā var piebraukt zemesgabalam.</p></details>
+</article>
+</div>
+</section>
+<section class="wrap block" id="projekti" hidden><h2>Mūsu projekti</h2><p class="gallery-lead">Apskatiet mājas dažādos būvniecības posmos. Atveriet attēlu, lai uzdotu jautājumu par konkrēto projektu.</p><div class="gallery"></div></section>
+<section class="wrap block faq" id="jautajumi">
+<h2>Biežākie jautājumi</h2>
+<div>
+<details><summary>Kur Latvijā strādājat?</summary><p>Visbiežāk būvējam Latgalē. Ja plānojat būvēt citā Latvijas reģionā, piezvaniet un nosauciet tuvāko pilsētu vai pagastu, lai varam pārrunāt iespējas.</p></details>
+<details><summary>Kā uzzināt, cik maksās mājas būvniecība?</summary><p>Izmaksas ietekmē mājas platība, konstrukcija, apdares līmenis un zemesgabala apstākļi. Lai pārrunātu izmaksas, zvaniet uz <a href="tel:+37126641184">+371 26641184</a> un īsi aprakstiet savu ieceri.</p></details>
+<details><summary>Cik ilgs laiks nepieciešams mājas būvniecībai?</summary><p>Termiņš atkarīgs no projekta gatavības, būvdarbu apjoma un izvēlētās apdares. Sarunā norādiet, kad vēlaties ievākties, lai varam apspriest iespējamo darbu grafiku.</p></details>
+</div></section>
+</main>
+<footer id="kontakti"><div class="wrap">
+<div class="contact"><div><h2>Pastāstiet par savu ieceri</h2><p>Zvaniet vai sūtiet īsziņu. Sāksim ar mājas veidu, platību un atrašanās vietu.</p></div>
+<div class="actions"><a class="pill primary" href="tel:+37126641184"><svg aria-hidden="true"><use href="#phone"/></svg>+371 26641184</a><a class="pill secondary" href="sms:+37126641184"><svg aria-hidden="true"><use href="#msg"/></svg>Rakstīt SMS</a></div></div>
+<div class="foot"><a href="#sakums" class="brand"><svg aria-hidden="true"><use href="#logo"/></svg>ARD Houses</a><span>Latgale, Latvija</span></div>
+</div></footer>
+<dialog id="viewer" aria-label="Projektu fotoattēli"><button class="round close" aria-label="Aizvērt"><svg aria-hidden="true"><use href="#close"/></svg></button>
+<img alt=""><div class="photo-info">
+<div class="slider"><button class="round prev" aria-label="Iepriekšējais foto"><svg aria-hidden="true"><use href="#chevron"/></svg></button><span aria-live="polite"></span><button class="round next" aria-label="Nākamais foto"><svg aria-hidden="true"><use href="#chevron"/></svg></button></div>
+<a class="pill primary ask" href="sms:+37126641184"><svg aria-hidden="true"><use href="#msg"/></svg>Jautāt par šo projektu</a>
+</div></dialog>
+</body></html>
